@@ -7,7 +7,7 @@
 /* Light mode(default) */
 :root {
   --color-body-fond: #ffffff;
-  --color-menu-background: #530000;
+  --color-menu-background: #770202;
   --color-menu-button-background: #ffffff;
   --color-menu-button-text: #000000;
   --color-hero-text: #ffffff;
@@ -16,12 +16,14 @@
   --color-carte-font: #ffffff;
   --color-carte-border: #7a7a7a;
   --color-carte-text: #000000;
-  --color-footer-background: #530000;
+  --color-carte-button-background: #770202;
+  --color-carte-button-text: #ffffff;
+  --color-footer-background: #770202;
   --color-footer-text: #ffffff;
 }
 
 /* Dark mode */
-body.darkMode {
+body.DarkMode {
   --color-body-fond: #000000;
   --color-menu-background: #000f4a;
   --color-menu-button-background: #ffffff;
@@ -32,6 +34,8 @@ body.darkMode {
   --color-carte-font: #01092c;
   --color-carte-border: #000f4a;
   --color-carte-text: #ffffff;
+  --color-carte-button-background: #ffffff;
+  --color-carte-button-text: #000f4a;
   --color-footer-background: #000f4a;
   --color-footer-text: #ffffff;
 }
@@ -126,6 +130,23 @@ body {
   }
 }
 
+#LoadMore {
+  display: block;
+  align-self: center;
+  width: 150px;
+  margin: 10px 0 20px;
+  padding: 10px 20px;
+  color: var(--color-hero-button-text);
+  background-color: var(--color-hero-button-background);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#LoadMore[hidden] {
+  display: none;
+}
+
 #Tendances {
   display: flex;
   flex-direction: column;
@@ -142,7 +163,7 @@ body {
 
 .movies-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 20px;
   padding: 20px;
 }
@@ -185,6 +206,27 @@ body {
     font-size: 1rem;
     margin: 0;
   }
+}
+
+.card-link .plot {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: center;
+  color: var(--color-carte-text);
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.KnowMore {
+  text-align: center;
+  color: var(--color-carte-button-text);
+  background-color: var(--color-carte-button-background);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  padding: 6px 12px;
 }
 
 /* .no-poster {
