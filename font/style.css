@@ -1,4 +1,4 @@
-@import url(https://www.dafontfree.io/stenz-graxon-pro-font/);
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -20,6 +20,7 @@
   --color-carte-button-text: #ffffff;
   --color-footer-background: #770202;
   --color-footer-text: #ffffff;
+  --color-footer-icon-background: #e40000;
 }
 
 /* Dark mode */
@@ -38,13 +39,14 @@ body.DarkMode {
   --color-carte-button-text: #000f4a;
   --color-footer-background: #000f4a;
   --color-footer-text: #ffffff;
+  --color-footer-icon-background: #0025b7;
 }
 
 body {
   background-color: var(--color-body-fond);
   padding: 0px;
   margin: 0px;
-  font-family: "graxon", sans-serif;
+  font-family: "Manrope", sans-serif;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -130,23 +132,6 @@ body {
   }
 }
 
-#LoadMore {
-  display: block;
-  align-self: center;
-  width: 150px;
-  margin: 10px 0 20px;
-  padding: 10px 20px;
-  color: var(--color-hero-button-text);
-  background-color: var(--color-hero-button-background);
-  border: none;
-  border-radius: 25px;
-  cursor: pointer;
-}
-
-#LoadMore[hidden] {
-  display: none;
-}
-
 #Tendances {
   display: flex;
   flex-direction: column;
@@ -229,6 +214,23 @@ body {
   padding: 6px 12px;
 }
 
+#LoadMore {
+  display: block;
+  align-self: center;
+  width: 150px;
+  margin: 10px 0 20px;
+  padding: 10px 20px;
+  color: var(--color-hero-button-text);
+  background-color: var(--color-hero-button-background);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#LoadMore[hidden] {
+  display: none;
+}
+
 /* .no-poster {
     width: 100%;
     height: auto;
@@ -257,7 +259,7 @@ footer {
   }
 
   img:hover {
-    background-color: #e40000;
+    background-color: var(--color-footer-icon-background);
     border-radius: 80px;
   }
 }
