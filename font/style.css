@@ -13,6 +13,8 @@
   --color-hero-text: #ffffff;
   --color-hero-button-background: #ffc400;
   --color-hero-button-text: #000000;
+  --color-search-border: #000000;
+  --color-search-background: #ffffff;
   --color-carte-font: #ffffff;
   --color-carte-border: #7a7a7a;
   --color-carte-text: #000000;
@@ -32,6 +34,8 @@ body.DarkMode {
   --color-hero-text: #ffffff;
   --color-hero-button-background: #ffc400;
   --color-hero-button-text: #000000;
+  --color-search-border: #000f4a;
+  --color-search-background: #01092c;
   --color-carte-font: #01092c;
   --color-carte-border: #000f4a;
   --color-carte-text: #ffffff;
@@ -52,6 +56,7 @@ body {
   min-height: 100vh;
 }
 
+/* style for the menu, hero section, tendances section, and footer for the home page */
 #Menu {
   position: sticky;
   z-index: 100;
@@ -157,7 +162,7 @@ body {
   text-decoration: none;
   color: var(--color-carte-text);
   background-color: var(--color-carte-font);
-  border: 2px solid var(--color-carte-border);
+  border: 3px solid var(--color-carte-border);
   border-radius: 10px;
   width: 100%;
   padding: 10px;
@@ -218,7 +223,7 @@ body {
   display: block;
   align-self: center;
   width: 150px;
-  margin: 10px 0 20px;
+  margin: 10px auto 20px;
   padding: 10px 20px;
   color: var(--color-hero-button-text);
   background-color: var(--color-hero-button-background);
@@ -262,4 +267,44 @@ footer {
     background-color: var(--color-footer-icon-background);
     border-radius: 80px;
   }
+}
+
+/* style css for the search page */
+#Search {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+#Search h1,
+#Search p {
+  text-align: center;
+  color: var(--color-carte-text);
+  padding: 0px 20px;
+}
+
+#SearchContainer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  align-self: center;
+  color: var(--color-carte-text);
+  background-color: var(--color-search-background);
+  padding: 10px;
+  border-radius: 25px;
+  border: 1.4px solid var(--color-search-border);
+  width: 300px;
+  margin-right: 5px;
+}
+
+.MoviesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
 }

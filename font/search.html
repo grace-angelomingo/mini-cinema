@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>search</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header id="Menu">
+      <div>
+        <img src="../source/logo.png" width="100px" height="80px" />
+      </div>
+
+      <div>
+        <a href="home.html">Home</a>
+        <a href="search.html">search</a>
+        <a href="movie.html">Movie</a>
+        <button id="button" type="button">Dark mode 🌙</button>
+      </div>
+    </header>
+
+    <main id="Search">
+      <div>
+        <h1>Search Movies</h1>
+        <p>
+          Every movie tells a story. It's up to you to live yours. Step into the
+          world of cinema, without limits.
+        </p>
+      </div>
+
+      <div id="SearchContainer">
+        <input
+          type="text"
+          id="SearchInput"
+          placeholder="Search for a movie..."
+          autocomplete="off"
+        />
+      </div>
+      <p id="NoResultsMessage" hidden>No results found.</p>
+      <div id="SearchResults" class="MoviesGrid"></div>
+      <button id="LoadMore" type="button" hidden>Load More Movies</button>
+    </main>
+
+    <footer>
+      <p>Follow us on</p>
+      <div>
+        <a
+          href="https://www.instagram.com/graceangelomingo?knvt=NXhyZDhqd2FwanZ6&utm_source=qr"
+          ><img src="../source/instagram.png" width="30px" height="30px"
+        /></a>
+        <a href="https://www.facebook.com/share/197XsK8n71/?mibextid=wwXIfr"
+          ><img src="../source/facebook.png" width="30px" height="30px"
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/grâce-ange-lomingo-6659b435a?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          ><img src="../source/linkedin.png" width="30px" height="30px"
+        /></a>
+      </div>
+    </footer>
+    <script type="module" src="../back/scriptSearch.js"></script>
+  </body>
+</html>
