@@ -151,14 +151,14 @@ body {
   padding: 0px 20px;
 }
 
-.movies-grid {
+.MoviesGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 20px;
   padding: 20px;
 }
 
-.card-link {
+.CardLink {
   text-decoration: none;
   color: var(--color-carte-text);
   background-color: var(--color-carte-font);
@@ -198,7 +198,7 @@ body {
   }
 }
 
-.card-link .plot {
+.CardLink .plot {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -300,11 +300,4 @@ input[type="text"] {
   border: 1.4px solid var(--color-search-border);
   width: 300px;
   margin-right: 5px;
-}
-
-.MoviesGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-  padding: 20px;
 }
