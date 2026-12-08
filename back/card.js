@@ -3,7 +3,7 @@ import { getMovieDetails } from "./api.js";
 export function createCard(movie, { withPlot = true } = {}) {
   const link = document.createElement("a");
   link.href = `movie.html?id=${movie.imdbID}`;
-  link.classList.add("card-link");
+  link.classList.add("CardLink");
 
   const img = document.createElement("img");
   img.src = movie.Poster !== "N/A" ? movie.Poster : "../source/no_poster.jpg";
