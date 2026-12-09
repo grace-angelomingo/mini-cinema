@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Movie</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header id="Menu">
+      <div>
+        <img src="../source/logo.png" width="100px" height="80px" />
+      </div>
+
+      <div>
+        <a href="home.html">Home</a>
+        <a href="search.html">search</a>
+        <a href="movie.html">Movie</a>
+        <button id="button" type="button">Dark mode 🌙</button>
+      </div>
+    </header>
+
+    <main id="MovieContainer">
+      <div>
+        <h1>All Movies</h1>
+        <p>
+          Captivating stories, unforgettable emotions. Explore a world of entertainment and immerse yourself in the art of storytelling through the lens of film.
+        </p>
+        
+        <!-- le contenu du film sera injecté dynamiquement ici par scriptmovie.js -->
+      </div>
+         <p id="LoadingMessage"></p>
+         <article id="MovieDetails" style="display: none;">
+    <div class="MoviePoster">
+      <img id="MoviePoster" src="" alt="Movie Poster" />
+    </div>
+
+    <div class="MovieInfo">
+      <h2 id="MovieTitle">Movie Title</h2>
+      <p><strong>Genre :</strong><span id="MovieGen">Genre</span></p>
+      <p><strong>Actors :</strong><span id="MovieActors">Actors</span></p>
+      <p><strong>DVD release date :</strong><span id="MovieReleaseDate">Release Date</span></p>
+
+<div class="MoviePlot">
+  <h3>Plot :</h3>
+  <p id="Plot"></p>
+</div>
+
+<div class="MovieRatings">
+  <h3>Ratings :</h3>
+  <ul id="RatingsList"></ul>
+</div>
+</div>
+</article>
+</main> 
+</body>
+</html> 
+
+     <footer>
+      <p>Follow us on</p>
+      <div>
+        <a
+          href="https://www.instagram.com/graceangelomingo?knvt=NXhyZDhqd2FwanZ6&utm_source=qr"
+          ><img src="../source/instagram.png" width="30px" height="30px"
+        /></a>
+        <a href="https://www.facebook.com/share/197XsK8n71/?mibextid=wwXIfr"
+          ><img src="../source/facebook.png" width="30px" height="30px"
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/grâce-ange-lomingo-6659b435a?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          ><img src="../source/linkedin.png" width="30px" height="30px"
+        /></a>
+      </div>
+    </footer>
+    <script type="module" src="../back/scriptMovie.js"></script>
+  </body>
+</html>
+
+  </body> 

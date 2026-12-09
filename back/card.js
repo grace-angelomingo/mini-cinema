@@ -5,9 +5,16 @@ export function createCard(movie, { withPlot = true } = {}) {
   link.href = `movie.html?id=${movie.imdbID}`;
   link.classList.add("CardLink");
 
+const defaultPoster = "../source/no_poster.jpg";
+
   const img = document.createElement("img");
   img.src = movie.Poster !== "N/A" ? movie.Poster : "../source/no_poster.jpg";
   img.alt = movie.Title;
+
+  img.onerror = function () {
+  this.onerror = null;
+  this.src = defaultPoster;
+};
 
   const title = document.createElement("h3");
   title.textContent = `${movie.Title} (${movie.Year})`;
