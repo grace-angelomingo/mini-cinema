@@ -36,7 +36,7 @@ const day = dateParts[0].padStart(2, "0");
 const numMonth = months[dateParts[1]] || "00"; // Default to "00" if month is not found
 const year = dateParts[2];
 
-return `${day}-${numMonth}-${year}`;
+return `${day}/${numMonth}/${year}`;
 }
 
 async function fetchMovieDetails() {

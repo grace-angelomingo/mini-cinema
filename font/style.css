@@ -98,6 +98,19 @@ body {
   border-radius: 25px;
 }
 
+
+/* media query for mobile devices (in home page, for menu) */
+@media (max-width: 768px) {
+  #Menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #Menu a {
+    margin: 5px 0;
+  }
+}
+
 #Hero {
   padding: 20px;
   margin: 30px;
@@ -134,6 +147,21 @@ body {
   a:hover {
     background-color: #e5b826;
     text-decoration: none;
+  }
+}
+
+
+/* media query for mobile devices (in home page, for hero section) */
+@media (min-width: 540px) {
+  #Hero {
+    padding: 20px;
+    margin: 20px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 539px) {
+  #Hero {
+    display:none;
   }
 }
 
@@ -289,13 +317,26 @@ input[type="text"] {
   margin-right: 5px;
 }
 
+
+/* media query for mobile devices (in search page) */
+@media (max-width: 768px) {
+  #Search {
+    padding: 20px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
 /* style css for the movie page */
 #MovieContainer {
   max-width: 1100px;
   margin: 40px auto;
   padding: 20px;
   color: var(--color-carte-text);
-}
+} 
 
 #MovieContainer h1,
 #MovieContainer p {
@@ -380,3 +421,40 @@ input[type="text"] {
   font-size: 0.9rem;
   font-weight: 600;
 }
+
+/* media query for mobile devices (in movie page) */
+@media (max-width: 768px) {
+  #MovieDetails {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  #MovieDetails img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  #MovieInfo {
+    align-items: center;
+    text-align: center;
+  }
+
+  #MovieInfo h2 {
+    font-size: 1.8rem;
+  }
+
+  #MovieInfo p {
+    font-size: 1.2rem;
+  }
+
+  #MoviePlot h2 {
+    font-size: 1.1rem;
+  }
+
+  #MoviePlot p {
+    font-size: 1rem;
+  }
+} 
+
