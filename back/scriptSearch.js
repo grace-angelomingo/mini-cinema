@@ -1,19 +1,6 @@
+import { changeMode } from "./theme.js";
 import { searchMovies } from "./api.js";
 import { createCard } from "./card.js";
-
-// We set up 2 modes, light and dark
-const button = document.querySelector("#button");
-
-function changeMode() {
-  document.body.classList.toggle("DarkMode");
-
-  if (document.body.classList.contains("DarkMode")) {
-    button.textContent = "Light mode ☀️";
-  } else {
-    button.textContent = "Dark mode 🌙";
-  }
-}
-button.addEventListener("click", changeMode);
 
 const input = document.getElementById("SearchInput");
 const searchResults = document.getElementById("SearchResults");
